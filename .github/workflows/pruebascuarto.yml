@@ -33,7 +33,7 @@ jobs:
     
     # 5. Construir la imagen
     - name: Construir imagen de docker
-      run: docker build -t ghcr.io/byronmoreno/tendencias_4toa:1.0.0
+      run: docker build -t ghcr.io/byronmoreno/tendencias_4toa:1.0.0 .
     
     # 6. Login a github - se debe crear la variable o secret GHCR_PATH
     - name: Login en Github registry
